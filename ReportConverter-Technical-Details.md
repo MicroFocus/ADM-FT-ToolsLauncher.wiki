@@ -1,22 +1,28 @@
 ## Conversion Map - `Junit`
 ### One report conversion mode
-| Junit element | UFT One GUITest | UFT One APITest | UFT One BPT |
+| UFT One | Junit `testsuites` | Junit `testsuite` | Junit `testcase` |
 | ---- | ---- | ---- | ---- |
-| `testsuites` | Test | Test | Test |
-| `testsuite` | `Iteration X / Action N`<br/>`Iteration X / Action N / Action Iteration Y` | `Iteration X / Activity N` | `... / Business Component N` |
-| `testcase` | Step | Activity | Step _or_ Activity |
+| GUITest | test | action _or_ action iteration | step |
+| APITest | test | iteration | activity |
+| BPT | test | business component | step _or_ activity |
+
+#### Junit `testsuite` name convention for one report
+| UFT One | Junit `testsuite` name convention |
+| ---- | ---- |
+| GUITest | `Iteration N / Action X`<br/>`Iteration N / Action M / Action Iteration X` |
+| APITest | `Iteration X` |
+| BPT | `... / Business Component X` |
 
 ### Aggregative report conversion mode (as of `1.0.20.1132`)
-The aggregative Junit Xml report has the following mappings between the UFT report nodes and Junit elements:
-| Junit element | UFT One report node |
-| ---- | ---- |
-| `testsuites` | Aggregative report |
-| `testsuite` | GUITest / APITest / BPT |
-| `testcase` | Step (for GUITest)<br/>Activity (for APITest)<br/>Step / Activity (for BPT) |
+| UFT One | Junit `testsuites` | Junit `testsuite` | Junit `testcase` |
+| ---- | ---- | ---- | ---- |
+| GUITest | aggregative report | test | step |
+| APITest | aggregative report | test | activity |
+| BPT | aggregative report | test | step _or_ activity |
 
-The testcase name in the Junit Xml report involves all the ancestor node types to distinguish among all other testcases:
-| Test type | Junit `testcase` name pattern |
+#### Junit `testcase` name convention for aggregative report
+| UFT One | Junit `testcase` name convention |
 | ---- | ---- |
-| GUITest | `Iteration X / Action N / Step M`<br/>`Iteration X / Action N / Action Iteration Y / Step M` |
-| APITest | `Iteration X / Activity M` |
-| BPT | `... / Business Component X / Step M`<br/>`... / Business Component X / Activity M` |
+| GUITest | `Iteration N / Action M / Step X`<br/>`Iteration N / Action M / Action Iteration K / Step X` |
+| APITest | `Iteration N / Activity X` |
+| BPT | `... / Business Component N / Step X`<br/>`... / Business Component N / Activity X` |
