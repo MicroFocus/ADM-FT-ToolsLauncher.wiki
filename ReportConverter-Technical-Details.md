@@ -13,14 +13,14 @@
 | APITest | `Iteration X` |
 | BPT | `... / Business Component X` |
 
-### Aggregative report conversion mode (as of `1.0.20.1132`)
+### Aggregate report conversion mode (as of `1.0.20.1132`)
 | UFT One | Junit `testsuites` | Junit `testsuite` | Junit `testcase` |
 | ---- | ---- | ---- | ---- |
-| GUITest | aggregative report | test | step |
-| APITest | aggregative report | test | activity |
-| BPT | aggregative report | test | step _or_ activity |
+| GUITest | aggregate report | test | step |
+| APITest | aggregate report | test | activity |
+| BPT | aggregate report | test | step _or_ activity |
 
-#### Junit `testcase` name convention for aggregative report
+#### Junit `testcase` name convention for aggregate report
 | UFT One | Junit `testcase` name convention |
 | ---- | ---- |
 | GUITest | `Iteration N / Action M / Step X`<br/>`Iteration N / Action M / Action Iteration K / Step X` |
