@@ -1,6 +1,7 @@
 ### README For Releases
+- [`v1.0 beta (rev.11)` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/blob/v1.0-beta-rev11/README.md) - **latest**
 - [`v1.0 beta (rev.11) RC1` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/blob/v1.0-beta-rev11-rc1/README.md)
-- [`v1.0 beta (rev.10)` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/blob/v1.0-beta-rev10/README.md) - **latest**
+- [`v1.0 beta (rev.10)` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/blob/v1.0-beta-rev10/README.md)
 - [`v1.0 beta (rev.9)` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/blob/v1.0-beta-rev9/README.md)
 - [`v1.0 beta (rev.8)` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/blob/v1.0-beta-rev8/README.md)
 - [`v1.0 beta (rev.7)` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/blob/v1.0-beta-rev7/README.md)
