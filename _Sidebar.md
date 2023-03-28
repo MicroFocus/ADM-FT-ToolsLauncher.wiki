@@ -1,7 +1,7 @@
 #### [Home](Home)
 
 #### Release Documents
-* [Release Documents](UFT-One-CI-Utilities-Release-Documents)
+* [Release Documents](Micro-Focus-UFT-One-CI-Utilities-Release-Documents)
 
 #### ReportConverter
 * [Technical Details](ReportConverter-Technical-Details)
