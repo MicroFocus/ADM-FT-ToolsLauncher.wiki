@@ -1,5 +1,6 @@
 ### UFT One CI Utilities
-- [`v24.2.0` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/tree/v24.2.0#title) - **latest**
+- [`v25.2.0` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/tree/v25.2.0#title) - **latest**
+- [`v24.2.0` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/tree/v24.2.0#title)
 - [`v1.0 beta (rev.14)` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/tree/v1.0-beta-rev14#title)
 - [`v1.0 beta (rev.13)` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/tree/v1.0-beta-rev13#title)
 - [`v1.0 beta (rev.13) RC2` README](https://github.com/MicroFocus/ADM-FT-ToolsLauncher/tree/v1.0-beta-rev13-rc2#title)
